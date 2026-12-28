@@ -512,7 +512,8 @@ let _oldSafeSave=safeSave; safeSave=function(){let r=_oldSafeSave();fbSave();ret
 let _oldSaveAll2=saveAll2; saveAll2=function(){purgeStaleKycs();_oldSaveAll2();};
 setTimeout(fbLoad,800);
 initSwipe();
-</script>
+if(cur){enter(cur)}else{fillRefFromUrl();}
+calcLive();updateSwapUI();updateTabDots();</script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jsQR/1.4.0/jsQR.min.js"></script>
 <script>
 let transfers=[];try{transfers=JSON.parse(localStorage.getItem('t_transfers')||'[]')}catch(e){transfers=[]}
